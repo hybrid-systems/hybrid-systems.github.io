@@ -1,1 +1,4 @@
-index.md
+---
+layout: page
+title: Interferometer Monte Carlo Simulation
+---
