@@ -9,4 +9,4 @@ This page contains the Monte‑Carlo simulation documentation.
 
 (Add your full text, figures, equations, notes, etc.)
 
-![RF Interferometer Short](RF Interferometer Short.jpg)
+
